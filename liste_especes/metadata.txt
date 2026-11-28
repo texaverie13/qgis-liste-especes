@@ -20,7 +20,7 @@ about=French naturalist databases are filled in by several people over several y
     The second, To check, records every judgement call and every discarded row — a mistyped CD NOM attached to the majority code, a vernacular name that diverges on a few rows, a row with no scientific name at all. It is the list of corrections to carry back into the database, not a technical log.
     Incomplete determinations such as "Plecotus sp." or "Myotis blythii/Myotis myotis" are not treated as duplicates: they are kept in a column of their own and are not counted as species.
     Fields are detected automatically; the drop-down menus are only there to correct a detection. The interface is in French, as the plugin targets French naturalist data.
-version=1.0.3
+version=1.0.4
 author=Valérie Texier
 email=solution@terrargos.fr
 
@@ -38,7 +38,8 @@ experimental=False
 deprecated=False
 hasProcessingProvider=yes
 tags=species,biodiversity,taxonomy,taxref,naturalist,ecology,vector,table,duplicates,france
-changelog=1.0.3 — Homepage now points to the plugin's page on the author's site.
+changelog=1.0.4 — Code cleanup for the plugins.qgis.org security scan
+    1.0.3 — Homepage now points to the plugin's page on the author's site.
     1.0.2 — Description and About in English, as required by the official repository.
     1.0.1 — Declares QGIS 4 compatibility (qgisMaximumVersion).
     1.0.0 — First public release.
