@@ -81,12 +81,12 @@ except Exception:                                    # QGIS 3.x
 def _type_champ():
     for chemin in (("DataType", "Any"), ("Any",)):
         obj = QgsProcessingParameterField
-        try:
-            for attribut in chemin:
-                obj = getattr(obj, attribut)
+        for attribut in chemin:
+            obj = getattr(obj, attribut, None)
+            if obj is None:
+                break
+        if obj is not None:
             return {"type": obj}
-        except AttributeError:
-            continue
     return {}
 
 
